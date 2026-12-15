@@ -1,6 +1,6 @@
 const nav = document.querySelector('#nav');
 const toggle = document.querySelector('#menu-toggle');
-const mobile = window.matchMedia('(max-width: 900px)');
+const mobile = window.matchMedia('(max-width: 1100px)');
 const groups = Array.from(nav.querySelectorAll('details'));
 
 function setMenu(open) {
